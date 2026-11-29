@@ -4,179 +4,90 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Vir2Nex Tech Solutions</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      color: #304254;
-      background: #fff;
-    }
-    nav {
-      position: fixed;
-      top: 0;
-      width: 100%;
-      background: #fff;
-      z-index: 100;
-      padding: 1.2rem 0;
-      text-align: center;
-      border-bottom: 1px solid #eee;
-    }
-    nav a {
-      display: inline-block;
-      margin: 0 1.5rem;
-      text-decoration: none;
-      color: #304254;
-      font-weight: 500;
-      text-transform: uppercase;
-      font-size: 0.9rem;
-      letter-spacing: 0.5px;
-    }
-    .hero {
-      height: 100vh;
-      background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)), url('https://vir2nex.com/media/4b44479fb4e94f92616f17e6b6e6268b.jpg') center/cover no-repeat;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      color: white;
-      padding-top: 4rem;
-    }
-    .hero-inner {
-      max-width: 700px;
-    }
-    .hero .label {
-      font-size: 1rem;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      margin-bottom: 1rem;
-      opacity: 0.9;
-    }
-    .hero h1 {
-      font-size: clamp(3.5rem, 8vw, 6rem);
-      font-weight: 300;
-      line-height: 1;
-      margin-bottom: 1.5rem;
-      letter-spacing: -1px;
-    }
-    .btn {
-      display: inline-block;
-      background: #fff;
-      color: #061bb0;
-      padding: 0.8rem 2rem;
-      text-decoration: none;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      font-size: 0.85rem;
-      border-radius: 4px;
-    }
-    section {
-      padding: 5rem 2rem;
-      max-width: 800px;
-      margin: 0 auto;
-    }
-    h2 {
-      font-size: 2rem;
-      color: #061bb0;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-bottom: 1.5rem;
-    }
-    .about p {
-      font-size: 1.1rem;
-      line-height: 1.8;
-    }
-    .services {
-      background: #ebf0f8;
-      max-width: none;
-    }
-    .services-inner {
-      max-width: 800px;
-      margin: 0 auto;
-    }
-    .service {
-      background: white;
-      margin: 1.5rem 0;
-      padding: 2rem;
-      border-radius: 8px;
-    }
-    .service h3 {
-      color: #061bb0;
-      text-transform: uppercase;
-      margin-bottom: 0.5rem;
-      letter-spacing: 0.5px;
-    }
-    .contact {
-      text-align: center;
-    }
-    .contact a {
-      color: #061bb0;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 1.1rem;
-      margin: 0 1rem;
-    }
-    footer {
-      text-align: center;
-      padding: 2rem;
-      background: #061bb0;
-      color: white;
-    }
-    @media (max-width: 600px) {
-      nav a { margin: 0 0.7rem; font-size: 0.8rem; }
-      .hero { padding-top: 5rem; }
-    }
+    body { font-family: 'Inter', sans-serif; }
   </style>
 </head>
-<body>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#services">What We Offer</a>
-    <a href="#contact">Contact Us</a>
-  </nav>
+<body class="bg-white text-slate-700">
+  <!-- Navbar -->
+  <header class="fixed top-0 w-full bg-white/90 backdrop-blur border-b border-slate-200 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="text-xl font-bold text-slate-900">VIR2NEX</div>
+      <nav class="hidden md:flex gap-8 text-sm font-medium">
+        <a href="#home" class="hover:text-slate-900">Home</a>
+        <a href="#about" class="hover:text-slate-900">About</a>
+        <a href="#services" class="hover:text-slate-900">What We Offer</a>
+        <a href="#contact" class="hover:text-slate-900">Contact</a>
+      </nav>
+      <a href="#contact" class="bg-slate-900 text-white px-5 py-2 rounded-lg text-sm font-medium hover:bg-slate-800">Get in Touch</a>
+    </div>
+  </header>
 
-  <section class="hero" id="home">
-    <div class="hero-inner">
-      <div class="label">VIR2NEX TECH SOLUTIONS</div>
-      <h1>Leave the tech to us.</h1>
-      <a href="#about" class="btn">Learn More</a>
+  <!-- Hero -->
+  <section id="home" class="pt-32 pb-20 px-6 bg-gradient-to-br from-slate-50 to-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <h1 class="text-5xl md:text-6xl font-bold text-slate-900 leading-tight mb-6">
+        Leave the tech to us.
+      </h1>
+      <p class="text-xl text-slate-600 mb-8 max-w-2xl mx-auto">
+        Robust data center hardware management, advanced virtualization, and comprehensive network security solutions.
+      </p>
+      <a href="#about" class="inline-block bg-slate-900 text-white px-8 py-3 rounded-lg font-medium hover:bg-slate-800">
+        Learn More
+      </a>
     </div>
   </section>
 
-  <section class="about" id="about">
-    <h2>The Vir2Nex Way</h2>
-    <p>At Vir2Nex, we specialize in robust data center hardware management, advanced virtualization, and comprehensive network security solutions that empower businesses to operate securely and efficiently. Our expertise spans the full spectrum of IT infrastructure, from provisioning and optimizing data center hardware to implementing resilient, scalable virtual environments. With a strong focus on protecting assets and ensuring seamless scalability, Vir2Nex is dedicated to building secure, future-ready IT environments tailored to meet the demands of modern businesses.</p>
+  <!-- About -->
+  <section id="about" class="py-20 px-6">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold text-slate-900 mb-6">The Vir2Nex Way</h2>
+      <p class="text-lg leading-relaxed text-slate-600">
+        At Vir2Nex, we specialize in robust data center hardware management, advanced virtualization, and comprehensive network security solutions that empower businesses to operate securely and efficiently. Our expertise spans the full spectrum of IT infrastructure, from provisioning and optimizing data center hardware to implementing resilient, scalable virtual environments. With a strong focus on protecting assets and ensuring seamless scalability, Vir2Nex is dedicated to building secure, future-ready IT environments tailored to meet the demands of modern businesses.
+      </p>
+    </div>
   </section>
 
-  <section class="services" id="services">
-    <div class="services-inner">
-      <h2>What We Offer</h2>
-      <div class="service">
-        <h3>Data Center Hardware Management</h3>
-        <p>Provisioning and optimizing data center hardware for reliable, high-performance infrastructure.</p>
-      </div>
-      <div class="service">
-        <h3>Advanced Virtualization</h3>
-        <p>Resilient and scalable virtual environments designed for modern business demands.</p>
-      </div>
-      <div class="service">
-        <h3>Network Security Solutions</h3>
-        <p>Comprehensive protection to safeguard assets and ensure secure operations.</p>
+  <!-- Services -->
+  <section id="services" class="py-20 px-6 bg-slate-50">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold text-slate-900 text-center mb-4">What We Offer</h2>
+      <p class="text-center text-slate-600 mb-12">Comprehensive IT infrastructure solutions designed for reliability and growth.</p>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+          <h3 class="text-xl font-semibold text-slate-900 mb-3">Data Center Hardware</h3>
+          <p class="text-slate-600">Expert provisioning, management, and optimization of data center infrastructure.</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+          <h3 class="text-xl font-semibold text-slate-900 mb-3">Advanced Virtualization</h3>
+          <p class="text-slate-600">Resilient, scalable virtual environments designed for efficiency and growth.</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+          <h3 class="text-xl font-semibold text-slate-900 mb-3">Network Security</h3>
+          <p class="text-slate-600">Comprehensive protection to keep your operations safe and compliant.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="contact" id="contact">
-    <h2>Contact Us</h2>
-    <p>Ready to leave the tech to us?</p>
-    <p style="margin-top:1.5rem;">
-      <a href="mailto:info@vir2nex.com">info@vir2nex.com</a>
-      <a href="tel:+1234567890">(123) 456-7890</a>
-    </p>
+  <!-- Contact -->
+  <section id="contact" class="py-20 px-6">
+    <div class="max-w-2xl mx-auto text-center">
+      <h2 class="text-3xl font-bold text-slate-900 mb-4">Contact Us</h2>
+      <p class="text-slate-600 mb-8">Ready to leave the tech to us? Get in touch.</p>
+      <div class="flex flex-col sm:flex-row justify-center gap-6 text-lg">
+        <a href="mailto:info@vir2nex.com" class="text-slate-900 font-medium hover:underline">info@vir2nex.com</a>
+        <a href="tel:+1234567890" class="text-slate-900 font-medium hover:underline">(123) 456-7890</a>
+      </div>
+    </div>
   </section>
 
-  <footer>
-    VIR2NEX Tech Solutions
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-400 py-8 text-center text-sm">
+    <p>&copy; 2026 Vir2Nex Tech Solutions. All rights reserved.</p>
   </footer>
 </body>
 </html>
