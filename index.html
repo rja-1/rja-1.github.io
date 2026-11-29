@@ -3,23 +3,220 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hello World</title>
+  <title>Vir2Nex Tech Solutions</title>
+  <meta name="description" content="Vir2Nex specializes in robust data center hardware management, advanced virtualization, and comprehensive network security solutions.">
   <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
-      font-family: system-ui, sans-serif;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-      margin: 0;
-      background: #f5f5f5;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: #1a1a1a;
+      background: #ffffff;
     }
-    h1 {
-      color: #333;
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #eee;
+      z-index: 1000;
+      padding: 1rem 2rem;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #061bb0;
+      letter-spacing: 0.5px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #304254;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: #061bb0; }
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #061bb0 0%, #0a2a8a 50%, #1a1a2e 100%);
+      color: white;
+      text-align: center;
+      padding: 6rem 2rem 4rem;
+      position: relative;
+    }
+    .hero-content h1 {
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      font-weight: 700;
+      margin-bottom: 1rem;
+      letter-spacing: -0.5px;
+    }
+    .hero-content p {
+      font-size: 1.25rem;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+      opacity: 0.9;
+    }
+    .btn {
+      display: inline-block;
+      background: #ffffff;
+      color: #061bb0;
+      padding: 0.9rem 2rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    section {
+      padding: 5rem 2rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1.5rem;
+      color: #061bb0;
+    }
+    .about p {
+      font-size: 1.15rem;
+      color: #444;
+      max-width: 800px;
+    }
+    .services {
+      background: #f8f9fa;
+    }
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .service-card {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      transition: transform 0.2s;
+    }
+    .service-card:hover { transform: translateY(-4px); }
+    .service-card h3 {
+      color: #061bb0;
+      margin-bottom: 0.75rem;
+    }
+    .contact {
+      text-align: center;
+    }
+    .contact form {
+      max-width: 500px;
+      margin: 2rem auto 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    input, textarea {
+      padding: 0.9rem;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    button[type="submit"] {
+      background: #061bb0;
+      color: white;
+      border: none;
+      padding: 1rem;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #1a1a2e;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hero { padding-top: 8rem; }
     }
   </style>
 </head>
 <body>
-  <h1>Hello World</h1>
+  <header>
+    <nav>
+      <div class="logo">VIR2NEX</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">What We Offer</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Leave the tech to us.</h1>
+      <p>Robust data center hardware management, advanced virtualization, and comprehensive network security solutions for modern businesses.</p>
+      <a href="#about" class="btn">Learn More</a>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2>The Vir2Nex Way</h2>
+    <p>At Vir2Nex, we specialize in robust data center hardware management, advanced virtualization, and comprehensive network security solutions that empower businesses to operate securely and efficiently. Our expertise spans the full spectrum of IT infrastructure, from provisioning and optimizing data center hardware to implementing resilient, scalable virtual environments. With a strong focus on protecting assets and ensuring seamless scalability, Vir2Nex is dedicated to building secure, future-ready IT environments tailored to meet the demands of modern businesses.</p>
+  </section>
+
+  <section class="services" id="services">
+    <h2>What We Offer</h2>
+    <div class="service-grid">
+      <div class="service-card">
+        <h3>Data Center Hardware</h3>
+        <p>Expert provisioning, management, and optimization of data center infrastructure to maximize performance and reliability.</p>
+      </div>
+      <div class="service-card">
+        <h3>Advanced Virtualization</h3>
+        <p>Resilient, scalable virtual environments designed for efficiency, flexibility, and seamless growth.</p>
+      </div>
+      <div class="service-card">
+        <h3>Network Security</h3>
+        <p>Comprehensive protection for your assets with modern security solutions that keep your operations safe and compliant.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Ready to leave the tech to us? Get in touch to discuss your infrastructure needs.</p>
+    <form action="#" method="post">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="How can we help?" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Vir2Nex Tech Solutions. All rights reserved.</p>
+  </footer>
 </body>
 </html>
