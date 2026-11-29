@@ -8,175 +8,169 @@
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       line-height: 1.6;
-      color: #1a1a1a;
-      background: #ffffff;
+      color: #304254;
+      background: #fff;
     }
     header {
       position: fixed;
       top: 0;
       width: 100%;
-      background: rgba(255,255,255,0.95);
-      backdrop-filter: blur(10px);
+      background: #fff;
       border-bottom: 1px solid #eee;
       z-index: 1000;
-      padding: 1rem 2rem;
+      padding: 1rem 0;
     }
     nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      max-width: 1200px;
+      max-width: 1100px;
       margin: 0 auto;
-    }
-    .logo {
-      font-size: 1.5rem;
-      font-weight: 700;
-      color: #061bb0;
-      letter-spacing: 0.5px;
-    }
-    .nav-links {
       display: flex;
-      gap: 2rem;
-      list-style: none;
+      justify-content: center;
+      gap: 3rem;
     }
-    .nav-links a {
+    nav a {
       text-decoration: none;
       color: #304254;
       font-weight: 500;
-      transition: color 0.2s;
+      text-transform: uppercase;
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
     }
-    .nav-links a:hover { color: #061bb0; }
+    nav a:hover { color: #061bb0; }
     .hero {
       min-height: 100vh;
       display: flex;
       align-items: center;
       justify-content: center;
-      background: linear-gradient(135deg, #061bb0 0%, #0a2a8a 50%, #1a1a2e 100%);
+      background: linear-gradient(rgba(6, 27, 176, 0.75), rgba(6, 27, 176, 0.6)), url('images/hero.jpg') center/cover no-repeat;
       color: white;
       text-align: center;
-      padding: 6rem 2rem 4rem;
-      position: relative;
+      padding: 8rem 2rem 4rem;
     }
-    .hero-content h1 {
-      font-size: clamp(2.5rem, 6vw, 4.5rem);
-      font-weight: 700;
-      margin-bottom: 1rem;
-      letter-spacing: -0.5px;
+    .hero h1 {
+      font-size: clamp(3rem, 7vw, 5.5rem);
+      font-weight: 400;
+      margin-bottom: 1.5rem;
+      letter-spacing: -1px;
     }
-    .hero-content p {
-      font-size: 1.25rem;
-      max-width: 700px;
-      margin: 0 auto 2rem;
-      opacity: 0.9;
+    .hero .sub {
+      font-size: 1.1rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 2rem;
+      opacity: 0.95;
     }
     .btn {
       display: inline-block;
-      background: #ffffff;
       color: #061bb0;
-      padding: 0.9rem 2rem;
-      border-radius: 6px;
+      background: #fff;
+      padding: 0.8rem 2rem;
       text-decoration: none;
-      font-weight: 600;
-      transition: transform 0.2s, box-shadow 0.2s;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      border-radius: 4px;
     }
-    .btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
-    }
+    .btn:hover { background: #f0f4ff; }
     section {
       padding: 5rem 2rem;
-      max-width: 1100px;
+      max-width: 900px;
       margin: 0 auto;
     }
     h2 {
-      font-size: 2.5rem;
-      margin-bottom: 1.5rem;
+      font-size: 2.2rem;
       color: #061bb0;
+      margin-bottom: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
     }
     .about p {
       font-size: 1.15rem;
-      color: #444;
-      max-width: 800px;
+      color: #304254;
+      line-height: 1.8;
     }
     .services {
-      background: #f8f9fa;
+      background: #ebf0f8;
+      max-width: none;
+      padding: 5rem 2rem;
     }
-    .service-grid {
+    .services-inner {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .service-list {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 2rem;
       margin-top: 2rem;
     }
-    .service-card {
+    .service {
       background: white;
       padding: 2rem;
-      border-radius: 12px;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
-      transition: transform 0.2s;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
     }
-    .service-card:hover { transform: translateY(-4px); }
-    .service-card h3 {
+    .service h3 {
       color: #061bb0;
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
     }
     .contact {
       text-align: center;
     }
     .contact form {
-      max-width: 500px;
+      max-width: 480px;
       margin: 2rem auto 0;
       display: flex;
       flex-direction: column;
       gap: 1rem;
     }
     input, textarea {
-      padding: 0.9rem;
+      padding: 0.9rem 1rem;
       border: 1px solid #ddd;
-      border-radius: 6px;
+      border-radius: 4px;
       font-size: 1rem;
     }
-    button[type="submit"] {
+    button {
       background: #061bb0;
       color: white;
       border: none;
       padding: 1rem;
-      border-radius: 6px;
+      border-radius: 4px;
       font-size: 1rem;
-      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
       cursor: pointer;
     }
     footer {
       text-align: center;
-      padding: 2rem;
-      background: #1a1a2e;
-      color: #aaa;
+      padding: 2.5rem;
+      background: #061bb0;
+      color: white;
       font-size: 0.9rem;
     }
-    @media (max-width: 768px) {
-      .nav-links { display: none; }
-      .hero { padding-top: 8rem; }
+    @media (max-width: 700px) {
+      nav { gap: 1.5rem; font-size: 0.85rem; }
+      .hero { padding-top: 7rem; }
     }
   </style>
 </head>
 <body>
   <header>
     <nav>
-      <div class="logo">VIR2NEX</div>
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">What We Offer</a></li>
-        <li><a href="#contact">Contact Us</a></li>
-      </ul>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">What We Offer</a>
+      <a href="#contact">Contact Us</a>
     </nav>
   </header>
 
   <section class="hero" id="home">
-    <div class="hero-content">
+    <div>
+      <div class="sub">VIR2NEX TECH SOLUTIONS</div>
       <h1>Leave the tech to us.</h1>
-      <p>Robust data center hardware management, advanced virtualization, and comprehensive network security solutions for modern businesses.</p>
       <a href="#about" class="btn">Learn More</a>
     </div>
   </section>
@@ -187,36 +181,38 @@
   </section>
 
   <section class="services" id="services">
-    <h2>What We Offer</h2>
-    <div class="service-grid">
-      <div class="service-card">
-        <h3>Data Center Hardware</h3>
-        <p>Expert provisioning, management, and optimization of data center infrastructure to maximize performance and reliability.</p>
-      </div>
-      <div class="service-card">
-        <h3>Advanced Virtualization</h3>
-        <p>Resilient, scalable virtual environments designed for efficiency, flexibility, and seamless growth.</p>
-      </div>
-      <div class="service-card">
-        <h3>Network Security</h3>
-        <p>Comprehensive protection for your assets with modern security solutions that keep your operations safe and compliant.</p>
+    <div class="services-inner">
+      <h2>What We Offer</h2>
+      <div class="service-list">
+        <div class="service">
+          <h3>Data Center Hardware Management</h3>
+          <p>Provisioning and optimizing data center hardware for reliable, high-performance infrastructure.</p>
+        </div>
+        <div class="service">
+          <h3>Advanced Virtualization</h3>
+          <p>Resilient and scalable virtual environments designed for modern business demands.</p>
+        </div>
+        <div class="service">
+          <h3>Network Security Solutions</h3>
+          <p>Comprehensive protection to safeguard assets and ensure secure operations.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="contact" id="contact">
     <h2>Contact Us</h2>
-    <p>Ready to leave the tech to us? Get in touch to discuss your infrastructure needs.</p>
-    <form action="#" method="post">
-      <input type="text" placeholder="Your Name" required>
-      <input type="email" placeholder="Your Email" required>
-      <textarea rows="5" placeholder="How can we help?" required></textarea>
-      <button type="submit">Send Message</button>
+    <p>Ready to leave the tech to us? Reach out to discuss your IT infrastructure needs.</p>
+    <form>
+      <input type="text" placeholder="Name" required>
+      <input type="email" placeholder="Email" required>
+      <textarea rows="5" placeholder="Message" required></textarea>
+      <button type="submit">Send</button>
     </form>
   </section>
 
   <footer>
-    <p>&copy; 2026 Vir2Nex Tech Solutions. All rights reserved.</p>
+    <p>VIR2NEX Tech Solutions &copy; 2026</p>
   </footer>
 </body>
 </html>
