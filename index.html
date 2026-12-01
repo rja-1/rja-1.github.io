@@ -12,6 +12,24 @@
         <link href="https://fonts.googleapis.com/css?family=Merriweather:400,300,300italic,400italic,700,700italic" rel="stylesheet" type="text/css" />
         <link href="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.css" rel="stylesheet" />
         <link href="css/styles.css" rel="stylesheet" />
+        <style>
+            .about-images img, .service-images img {
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+                border-radius: 8px;
+                margin-bottom: 1rem;
+            }
+            .about-images, .service-images {
+                display: flex;
+                gap: 1rem;
+                justify-content: center;
+                flex-wrap: wrap;
+                margin: 1.5rem 0;
+            }
+            .about-images img { max-width: 220px; }
+            .service-images img { max-width: 180px; }
+        </style>
     </head>
     <body id="page-top">
         <!-- Navigation-->
@@ -50,6 +68,10 @@
                     <div class="col-lg-8 text-center">
                         <h2 class="text-white mt-0">The Vir2Nex Way</h2>
                         <hr class="divider divider-light" />
+                        <div class="about-images">
+                            <img src="images/hero-tech.jpg" alt="Tech workspace">
+                            <img src="images/coding.jpg" alt="Coding">
+                        </div>
                         <p class="text-white-75 mb-4">At Vir2Nex, we specialize in robust data center hardware management, advanced virtualization, and comprehensive network security solutions that empower businesses to operate securely and efficiently. Our expertise spans the full spectrum of IT infrastructure, from provisioning and optimizing data center hardware to implementing resilient, scalable virtual environments. With a strong focus on protecting assets and ensuring seamless scalability, Vir2Nex is dedicated to building secure, future-ready IT environments tailored to meet the demands of modern businesses.</p>
                         <a class="btn btn-light btn-xl" href="#services">What We Offer</a>
                     </div>
@@ -61,6 +83,10 @@
             <div class="container px-4 px-lg-5">
                 <h2 class="text-center mt-0">What We Offer</h2>
                 <hr class="divider" />
+                <div class="service-images">
+                    <img src="images/analytics.jpg" alt="Analytics">
+                    <img src="images/code-screen.jpg" alt="Code">
+                </div>
                 <div class="row gx-4 gx-lg-5">
                     <div class="col-lg-4 col-md-6 text-center">
                         <div class="mt-5">
