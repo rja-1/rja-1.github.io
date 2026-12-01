@@ -13,22 +13,19 @@
         <link href="https://cdnjs.cloudflare.com/ajax/libs/SimpleLightbox/2.1.0/simpleLightbox.min.css" rel="stylesheet" />
         <link href="css/styles.css" rel="stylesheet" />
         <style>
-            .about-images img, .service-images img {
+            .service-img {
                 width: 100%;
-                height: 200px;
+                max-width: 180px;
+                height: 140px;
                 object-fit: cover;
                 border-radius: 8px;
                 margin-bottom: 1rem;
             }
-            .about-images, .service-images {
-                display: flex;
-                gap: 1rem;
-                justify-content: center;
-                flex-wrap: wrap;
-                margin: 1.5rem 0;
+            .about-img {
+                width: 100%;
+                max-width: 400px;
+                border-radius: 8px;
             }
-            .about-images img { max-width: 220px; }
-            .service-images img { max-width: 180px; }
         </style>
     </head>
     <body id="page-top">
@@ -64,16 +61,15 @@
         <!-- About-->
         <section class="page-section bg-primary" id="about">
             <div class="container px-4 px-lg-5">
-                <div class="row gx-4 gx-lg-5 justify-content-center">
-                    <div class="col-lg-8 text-center">
+                <div class="row gx-4 gx-lg-5 align-items-center">
+                    <div class="col-lg-7">
                         <h2 class="text-white mt-0">The Vir2Nex Way</h2>
                         <hr class="divider divider-light" />
-                        <div class="about-images">
-                            <img src="images/hero-tech.jpg" alt="Tech workspace">
-                            <img src="images/coding.jpg" alt="Coding">
-                        </div>
                         <p class="text-white-75 mb-4">At Vir2Nex, we specialize in robust data center hardware management, advanced virtualization, and comprehensive network security solutions that empower businesses to operate securely and efficiently. Our expertise spans the full spectrum of IT infrastructure, from provisioning and optimizing data center hardware to implementing resilient, scalable virtual environments. With a strong focus on protecting assets and ensuring seamless scalability, Vir2Nex is dedicated to building secure, future-ready IT environments tailored to meet the demands of modern businesses.</p>
                         <a class="btn btn-light btn-xl" href="#services">What We Offer</a>
+                    </div>
+                    <div class="col-lg-5 text-center mt-4 mt-lg-0">
+                        <img src="assets/img/portfolio/fullsize/computer1.png" alt="Vir2Nex" class="about-img">
                     </div>
                 </div>
             </div>
@@ -83,13 +79,10 @@
             <div class="container px-4 px-lg-5">
                 <h2 class="text-center mt-0">What We Offer</h2>
                 <hr class="divider" />
-                <div class="service-images">
-                    <img src="images/analytics.jpg" alt="Analytics">
-                    <img src="images/code-screen.jpg" alt="Code">
-                </div>
                 <div class="row gx-4 gx-lg-5">
                     <div class="col-lg-4 col-md-6 text-center">
                         <div class="mt-5">
+                            <img src="assets/img/portfolio/thumbnails/computer2.png" alt="Data Center Hardware" class="service-img">
                             <div class="mb-2"><i class="bi-hdd-rack fs-1 text-primary"></i></div>
                             <h3 class="h4 mb-2">Data Center Hardware</h3>
                             <p class="text-muted mb-0">Expert provisioning, management, and optimization of data center infrastructure to maximize performance and reliability.</p>
@@ -97,6 +90,7 @@
                     </div>
                     <div class="col-lg-4 col-md-6 text-center">
                         <div class="mt-5">
+                            <img src="assets/img/portfolio/thumbnails/computer3.png" alt="Advanced Virtualization" class="service-img">
                             <div class="mb-2"><i class="bi-cloud fs-1 text-primary"></i></div>
                             <h3 class="h4 mb-2">Advanced Virtualization</h3>
                             <p class="text-muted mb-0">Resilient, scalable virtual environments designed for efficiency, flexibility, and seamless growth.</p>
@@ -104,6 +98,7 @@
                     </div>
                     <div class="col-lg-4 col-md-6 text-center">
                         <div class="mt-5">
+                            <img src="assets/img/portfolio/thumbnails/computer4.png" alt="Network Security" class="service-img">
                             <div class="mb-2"><i class="bi-shield-check fs-1 text-primary"></i></div>
                             <h3 class="h4 mb-2">Network Security</h3>
                             <p class="text-muted mb-0">Comprehensive protection for your assets with modern security solutions that keep your operations safe and compliant.</p>
